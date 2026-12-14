@@ -1,0 +1,237 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  color: var(--pure-white);
+  background-color: var(--deep-navy);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Editorial Typography */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--soft-gold);
+  margin-bottom: 0.85rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.1rem, 4.5vw, 3.6rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--pure-white);
+}
+
+.section-subtitle {
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  line-height: 1.7;
+  max-width: 640px;
+  color: var(--light-cream);
+}
+
+/* Navy Glassmorphism Surfaces */
+.glass-card-navy {
+  background: var(--glass-navy);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--glass-blue-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-navy);
+  color: var(--pure-white);
+}
+
+.glass-card-nazar {
+  background: linear-gradient(155deg, rgba(20, 24, 74, 0.86) 0%, rgba(16, 18, 60, 0.92) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(169, 232, 241, 0.26);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-navy), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  color: var(--pure-white);
+}
+
+/* Subtle Translucent Navy Overlay for Pattern Readability */
+.nazar-readability-overlay {
+  position: relative;
+}
+
+.nazar-readability-overlay::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 45%, rgba(16, 18, 60, 0.58) 0%, rgba(16, 18, 60, 0.82) 100%);
+  z-index: 1;
+}
+
+/* Primary Royal Blue & Turquoise Buttons with Golden Glow Hover */
+.btn-nazar {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 32px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(169, 232, 241, 0.55);
+  background: var(--grad-button);
+  color: var(--pure-white);
+  font-weight: 600;
+  font-size: 0.98rem;
+  letter-spacing: 0.03em;
+  box-shadow: 0 12px 30px rgba(38, 60, 186, 0.45), 0 0 18px rgba(83, 215, 223, 0.28);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s ease,
+    border-color 0.28s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.btn-nazar::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -75%;
+  width: 50%;
+  height: 200%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+  transform: rotate(25deg);
+  transition: left 0.65s ease;
+}
+
+.btn-nazar:hover {
+  transform: translateY(-3px) scale(1.02);
+  border-color: var(--soft-gold);
+  box-shadow: 0 16px 38px rgba(38, 60, 186, 0.55), 0 0 26px rgba(233, 189, 84, 0.62);
+  color: var(--pure-white);
+}
+
+.btn-nazar:hover::after {
+  left: 130%;
+}
+
+.btn-nazar:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.btn-nazar-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 26px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid rgba(83, 215, 223, 0.55);
+  background: rgba(16, 18, 60, 0.72);
+  color: var(--pure-white);
+  font-weight: 600;
+  font-size: 0.94rem;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-nazar-outline:hover {
+  background: rgba(66, 91, 232, 0.45);
+  border-color: var(--soft-gold);
+  color: var(--pure-white);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(233, 189, 84, 0.35);
+}
+
+/* Section Layout Helpers */
+.surprise-section {
+  position: relative;
+  padding: 96px 0;
+  overflow: hidden;
+  background-color: var(--deep-navy);
+  color: var(--pure-white);
+}
+
+@media (max-width: 767.98px) {
+  .surprise-section {
+    padding: 68px 0;
+  }
+}
+
+/* Shimmer Text in Evil Eye Palette */
+@keyframes shimmerText {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.text-shimmer {
+  background: linear-gradient(90deg, #FFFFFF 0%, #A9E8F1 26%, #53D7DF 50%, #E9BD54 74%, #FFFFFF 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerText 7s linear infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0D2C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #263CBA, #53D7DF);
+  border-radius: 999px;
+}
+
+/* Focus Accessibility */
+button:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--soft-gold);
+  outline-offset: 3px;
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

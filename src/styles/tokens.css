@@ -1,0 +1,44 @@
+:root {
+  /* Evil Eye / Nazar Color Palette */
+  --royal-blue: #263CBA;
+  --deep-navy: #10123C;
+  --electric-blue: #425BE8;
+  --turquoise: #53D7DF;
+  --sky-blue: #A9E8F1;
+  --pure-white: #FFFFFF;
+  --soft-gold: #E9BD54;
+  --light-cream: #FFF9E8;
+
+  /* Extended Navy & Blue Tones */
+  --midnight-abyss: #090B26;
+  --navy-surface: #14184A;
+  --cobalt-shadow: #1A2368;
+
+  /* Gradients */
+  --grad-navy: radial-gradient(circle at 50% 25%, #202C7A 0%, #10123C 58%, #090B26 100%);
+  --grad-royal: linear-gradient(135deg, #10123C 0%, #1B256B 50%, #10123C 100%);
+  --grad-button: linear-gradient(135deg, #263CBA 0%, #425BE8 52%, #53D7DF 100%);
+  --grad-gold-accent: linear-gradient(135deg, #E9BD54 0%, #FFF9E8 100%);
+  --grad-finale: linear-gradient(180deg, #090B26 0%, #10123C 38%, #1F3299 75%, #263CBA 100%);
+
+  /* Glassmorphism */
+  --glass-navy: rgba(16, 18, 60, 0.78);
+  --glass-navy-strong: rgba(16, 18, 60, 0.88);
+  --glass-blue-border: rgba(83, 215, 223, 0.28);
+  --glass-gold-border: rgba(233, 189, 84, 0.45);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-script: 'Dancing Script', 'Brush Script MT', cursive;
+
+  /* Shadows & Glows */
+  --shadow-navy: 0 20px 50px rgba(5, 7, 26, 0.55);
+  --glow-turquoise: 0 0 26px rgba(83, 215, 223, 0.45);
+  --glow-gold: 0 0 24px rgba(233, 189, 84, 0.55);
+  --glow-electric: 0 0 32px rgba(66, 91, 232, 0.55);
+
+  /* Radii */
+  --radius-card: 24px;
+  --radius-pill: 9999px;
+}

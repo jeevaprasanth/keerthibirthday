@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="ks-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#263CBA" />
+      <stop offset="50%" stop-color="#53D7DF" />
+      <stop offset="100%" stop-color="#A9E8F1" />
+    </linearGradient>
+    <linearGradient id="ks-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9BD54" />
+      <stop offset="100%" stop-color="#D4A03A" />
+    </linearGradient>
+    <filter id="ks-glow">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <circle cx="50" cy="50" r="46" fill="url(#ks-grad)" stroke="url(#ks-gold)" stroke-width="2.5" />
+  <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(233,189,84,0.35)" stroke-width="1" stroke-dasharray="8,6" />
+  <path d="M 28 22 Q 28 15 36 15 Q 44 15 44 22 L 44 30 Q 44 37 36 37 Q 28 37 28 30 L 28 22 Z" fill="#FFFFFF" filter="url(#ks-glow)" />
+  <path d="M 44 30 L 30 50 L 44 70" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#ks-glow)" />
+  <path d="M 62 22 Q 70 22 74 28 Q 78 34 78 42 Q 78 50 72 56 Q 66 62 60 66 Q 54 70 50 70 Q 44 70 42 64 Q 40 58 46 52 Q 52 46 60 42 Q 66 38 70 32 Q 74 26 70 22 Q 66 18 62 18 Z" fill="#FFFFFF" filter="url(#ks-glow)" />
+  <circle cx="34" cy="50" r="2" fill="url(#ks-gold)" opacity="0.9" />
+  <circle cx="66" cy="50" r="2" fill="url(#ks-gold)" opacity="0.9" />
+</svg>
